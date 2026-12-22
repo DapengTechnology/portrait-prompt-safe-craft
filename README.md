@@ -1,14 +1,15 @@
 # Portrait Prompt Safe Craft
 
-A standalone, compliant AI agent skill (`SKILL.md`) for generating **Douyin aesthetic portrait photos (T2I / reference edit)** and **Muse short-video prompts (I2V / T2V)** with 35mm indie-film realism and false-positive-safe editorial phrasing.
+抖音氛围感人像生图与 Muse 短视频合规防误杀提示词 Skill（`SKILL.md`），适用于 Muse、Seedance、Sora、Veo、Kling、Runway 等单框视频与图像生成模型。
 
-## Highlights
+## 核心亮点
 
-- **Douyin Aesthetic Focus**: Built for 9:16 vertical short-video pacing, everyday OOTD fashion, natural micro-expressions, handheld smartphone selfie angles, and smooth low-angle vertical tilt-up shots.
-- **False-Positive-Safe Craft**: Replaces automated-classifier trigger words with neutral editorial fashion and cinematography terminology, and delegates outfit details to the reference image in I2V workflows.
-- **Muse-Ready Single-Box Structure**: 100% pure-positive 4-part prompt layout with realistic matte skin pores, practical low-key lighting, fine film/sensor grain, and strictly no-dialogue diegetic audio (ready for post-production BGM).
+- **抖音氛围感双模式**：覆盖 9:16 竖屏日常 OOTD 人像生图（T2I / 参考图编辑）与 Muse 短视频提示词（I2V / T2V），包含自然微表情、手机前置自拍与低机位上拉运镜。
+- **合规防误杀词库与穿搭直读**：用中性日常穿搭词与标准电影运镜词替代高误判词，I2V 场景交由参考图直读穿搭，减少正常创作被自动审核误拦。
+- **I2V 曝光强制对齐**：亮场景严格锁死参考图原亮度（`zero darkening or exposure drop`），仅在暗调/夜景参考图中使用低照度压暗词，避免生成后画面突然变暗。
+- **多段剪辑首帧对齐策略**：低机位或全身起步优先生成 10 秒连贯长镜头再后期裁剪 3 秒；单独生成 3 秒中近景/特写时，配合裁切后的对应首帧图，避免强行切景别导致形变或误判。
 
-## Repository Structure
+## 仓库结构
 
 ```text
 .
@@ -16,6 +17,6 @@ A standalone, compliant AI agent skill (`SKILL.md`) for generating **Douyin aest
 └── SKILL.md
 ```
 
-## Usage
+## 使用方式
 
-Import `SKILL.md` into your AI assistant's Skills library or reference it directly when drafting compliant Douyin portrait image and Muse short-video prompts.
+将 `SKILL.md` 导入你的 AI 助手 Skills 库，或在撰写抖音氛围感人像生图 / Muse 图生视频提示词时直接引用。
